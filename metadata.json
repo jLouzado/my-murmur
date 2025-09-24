@@ -1,0 +1,7 @@
+{
+  "name": "Reliable Voice Transcriber",
+  "description": "A reliable voice transcription app that records your voice notes, transcribes them using AI, and safely stores your recordings even if transcription fails, allowing for retries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
